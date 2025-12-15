@@ -1,0 +1,4 @@
+.env
+./mcp_servers/.env
+./venv
+./.idea
